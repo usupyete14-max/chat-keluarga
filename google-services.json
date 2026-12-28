@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "306908076949",
+    "project_id": "chatkeluargayufan",
+    "storage_bucket": "chatkeluargayufan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306908076949:android:8e9b85bc1df1464fa4f49c",
+        "android_client_info": {
+          "package_name": "com.yufan.chatkeluarga"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "306908076949-3id6eul4cgcqibplhacq56tb8tcq0q1a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yufan.chatkeluarga",
+            "certificate_hash": "b20954e19e5f6657d025affb7cf1551ee3b6e196"
+          }
+        },
+        {
+          "client_id": "306908076949-m6edoqf1nap14a16cqnh31eg81ristrc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcoGBvvWzdYy05KrajtRD7WXJl1VikvEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "306908076949-m6edoqf1nap14a16cqnh31eg81ristrc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
